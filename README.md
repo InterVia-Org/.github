@@ -92,7 +92,7 @@ flowchart LR
 | 🧠 [ai-service](https://github.com/InterVia-Org/ai-service) | `Python` + `FastAPI` + `RAG` | AI Squad 🧠 | HR/Tech question retrieval & generation, TTS, and upcoming STT/evaluation |
 | 💻 [frontend-app](https://github.com/InterVia-Org/frontend-app) | `Web Client` | Frontend Squad 💻 | Web user interface, interview session flow, audio recording, and feedback display |
 | 📱 [mobile-app](https://github.com/InterVia-Org/mobile-app) | `Flutter` (`Dart`) | Mobile Squad 📱 | Cross-platform mobile interview app, audio recording, and feedback display |
-| 🎨 UI/UX Design ([project-docs](https://github.com/InterVia-Org/project-docs)) | `Figma` / `Design System` | UI/UX Squad 🎨 | User flows, wireframes, design system, and interactive prototypes for Web & Flutter |
+| 🎨 [UI/UX Design](https://github.com/InterVia-Org/UI-UX) | `Figma` / `Design System` | UI/UX Squad 🎨 | User flows, wireframes, design system, and interactive prototypes for Web & Flutter |
 
 ---
 
