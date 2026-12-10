@@ -3,11 +3,12 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:4F46E5,100:06B6D4&height=220&section=header&text=InterVia&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI-Powered%20Interview%20Simulator%20%7C%20GPTeam%202026&descAlignY=58&descSize=19" width="100%" alt="InterVia Banner" />
 
 <a href="https://github.com/InterVia-Org">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=4F46E5&center=true&vCenter=true&width=780&height=50&lines=Welcome+Home,+GPTeam+Legends!;Where+AI+Meets+Real-World+Interview+Mastery;Backend+%2B+AI+%2B+Web+%2B+Flutter+%3D+One+Unstoppable+Squad;Tanta+University+%E2%80%A2+Faculty+of+Computers+%26+Information" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=4F46E5&center=true&vCenter=true&width=780&height=50&lines=Welcome+Home,+GPTeam+Legends!;Where+AI+Meets+Real-World+Interview+Mastery;UI%2FUX+%2B+Backend+%2B+AI+%2B+Web+%2B+Flutter+%3D+Dream+Squad;Tanta+University+%E2%80%A2+Faculty+of+Computers+%26+Information" alt="Typing Animation" />
 </a>
 
 <br />
 
+![UI/UX Design](https://img.shields.io/badge/UI%2FUX_Design-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
@@ -33,6 +34,7 @@
 
 إحنا **تيم فرفوش بس الكود بتاعنا مبيهزرش** 😄🔥، وعشان نطلع مشروع يشرّفنا يوم المناقشة قدام **د/ عايدة نصر** وبأعلى جودة ممكنة، كل فرقة ليها مساحتها وبتبدع فيها بأريحية تامة:
 
+- 🎨 **UI/UX Squad:** الفنانين اللي بيرسموا روح المشروع وتجربة المستخدم الشيك قبل ما نكتب أول سطر كود.
 - ⚙️ **Backend Squad:** عمود السيرفر والمعماريات النضيفة والـ APIs اللي بتربط الدنيا ببعضها.
 - 🧠 **AI Squad:** العقل المدبر وراء أسئلة الـ RAG والتقييم الذكي وتحويل الصوت.
 - 💻 **Frontend Squad:** الواجهة الشيك والتجربة السلسة اللي هتبهر أي مستخدم من أول نظرة.
@@ -90,6 +92,7 @@ flowchart LR
 | 🧠 [ai-service](https://github.com/InterVia-Org/ai-service) | `Python` + `FastAPI` + `RAG` | AI Squad 🧠 | HR/Tech question retrieval & generation, TTS, and upcoming STT/evaluation |
 | 💻 [frontend-app](https://github.com/InterVia-Org/frontend-app) | `Web Client` | Frontend Squad 💻 | Web user interface, interview session flow, audio recording, and feedback display |
 | 📱 [mobile-app](https://github.com/InterVia-Org/mobile-app) | `Flutter` (`Dart`) | Mobile Squad 📱 | Cross-platform mobile interview app, audio recording, and feedback display |
+| 🎨 UI/UX Design ([project-docs](https://github.com/InterVia-Org/project-docs)) | `Figma` / `Design System` | UI/UX Squad 🎨 | User flows, wireframes, design system, and interactive prototypes for Web & Flutter |
 
 ---
 
