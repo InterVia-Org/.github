@@ -15,7 +15,8 @@
 
 ```mermaid
 flowchart LR
-    FE["Frontend Client"] -->|"REST API + JWT"| BE["ASP.NET Core Backend API"]
+    FE["Web Client (Frontend)"] -->|"REST API + JWT"| BE["ASP.NET Core Backend API"]
+    MOB["Mobile App (Flutter)"] -->|"REST API + JWT"| BE
     BE -->|"EF Core"| DB[("SQL Server Database")]
     BE -->|"Internal HTTP / REST"| AI["Python FastAPI AI Service"]
     AI -->|"Local Embeddings"| RAG["HR RAG Index (MiniLM)"]
@@ -31,7 +32,8 @@ flowchart LR
 | [project-docs](https://github.com/InterVia-Org/project-docs) | Markdown / Mermaid | All Teams | API contracts, architecture design, database ERD, and shared specifications |
 | [backend-api](https://github.com/InterVia-Org/backend-api) | ASP.NET Core + SQL Server | Backend Team | Auth, interview lifecycle, catalog management, audio storage, and AI orchestration |
 | [ai-service](https://github.com/InterVia-Org/ai-service) | Python + FastAPI + RAG | AI Team | HR/Tech question retrieval & generation, TTS, and upcoming STT/evaluation |
-| [frontend-app](https://github.com/InterVia-Org/frontend-app) | Web Client | Frontend Team | User interface, interview session flow, audio recording, and feedback display |
+| [frontend-app](https://github.com/InterVia-Org/frontend-app) | Web Client | Frontend Team | Web user interface, interview session flow, audio recording, and feedback display |
+| [mobile-app](https://github.com/InterVia-Org/mobile-app) | Flutter (Dart) | Mobile Team | Cross-platform mobile interview app, audio recording, and feedback display |
 
 ---
 
